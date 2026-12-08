@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Govinda 👋
 
-<!--
-**govindakarthkeyanpothukuchi/govindakarthkeyanpothukuchi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Computer Science student at **Universität Paderborn** (expected March 2028) with a B.Tech in Data Science from GITAM.
 
-Here are some ideas to get you started:
+### 💼 Experience
+- **Software Developer @ Keyloop**: resolved 150+ critical issues and optimised KCML solutions for automotive clients
+- **Core Software Technologies**: built a computer-vision car-counting system
+- **IBM SkillsBuild (intern)**: heart-disease prediction models
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech
+Python · NumPy · Pandas · OpenCV / Computer Vision · Machine Learning · JavaScript
+
+### 🌍 Languages
+English (fluent) · German (A2, improving)
+
+### 📫 Connect
+[LinkedIn](https://www.linkedin.com/in/govinda0302)
