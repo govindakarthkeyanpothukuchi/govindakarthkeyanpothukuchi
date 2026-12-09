@@ -22,6 +22,12 @@
 | **Developer** @ Core Software Technologies | Built a **computer-vision car-counting system** |
 | **Intern** @ IBM SkillsBuild | Built **heart-disease prediction** models with machine learning |
 
+### 📂 Featured projects
+| Project | What it does | Tech |
+|---|---|---|
+| 🚗 [**Car Counter**](https://github.com/govindakarthkeyanpothukuchi/car-counter-opencv) | Counts vehicles in traffic video using background subtraction, contour detection and a centroid tracker | Python · OpenCV |
+| ❤️ [**Heart Disease Prediction**](https://github.com/govindakarthkeyanpothukuchi/heart-disease-prediction) | Predicts heart disease from 13 clinical features: **86.7% accuracy** with Random Forest | Python · pandas · scikit-learn |
+
 ### 🛠️ Tech stack
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
